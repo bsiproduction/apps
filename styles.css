@@ -3,7 +3,7 @@
   --fg:#F1F2F3; --muted:#A9AFB6; --faint:#7D848C;
   --border:#22262B; --border-strong:#30353C;
   --accent:#F1F2F3; --on-accent:#0A0B0D;
-  --shopcall:#7FB4EA; --standby:#F0C75E; --patchmap:#3FB3A7; --loader:#F0924A; --trusstape:#E879F9;
+  --shopcall:#7FB4EA; --standby:#F0C75E; --patchmap:#3FB3A7; --loader:#F0924A; --trusstape:#E879F9; --cableruns:#F2678E; --readback:#EF5D4E;
   --sans:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
   --ease:cubic-bezier(.2,.7,.2,1);
@@ -50,8 +50,8 @@ code,.kbd{font:500 .9em var(--mono);color:var(--fg);background:var(--raised);pad
 .hero h1{font-size:clamp(40px,7vw,96px);font-weight:800;letter-spacing:-.035em;line-height:.98;margin:18px auto 22px;max-width:18ch}
 .hero h1 .w{display:inline-block}
 .hero .lede{font-size:clamp(17px,2.2vw,23px);color:var(--muted);max-width:46ch;margin:0 auto;font-weight:500;line-height:1.45}
-.icons{display:flex;justify-content:center;gap:clamp(14px,3vw,36px);margin:56px auto 0;flex-wrap:wrap}
-.icons a{text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:12px;width:clamp(84px,14vw,132px)}
+.icons{display:flex;justify-content:center;gap:clamp(10px,2vw,26px);margin:56px auto 0;flex-wrap:wrap}
+.icons a{text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:12px;width:clamp(72px,11vw,116px)}
 .icons img{width:100%;aspect-ratio:1;border-radius:22.5%;box-shadow:0 30px 60px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.06);transition:transform .5s var(--ease)}
 .icons a:hover img{transform:translateY(-8px) scale(1.04)}
 .icons .n{font-weight:600;font-size:14px}
@@ -68,15 +68,16 @@ code,.kbd{font:500 .9em var(--mono);color:var(--fg);background:var(--raised);pad
 .flow{padding:10vh 0}
 .flow h2{font-size:clamp(30px,4.6vw,56px);font-weight:700;max-width:22ch}
 .flow .lede{color:var(--muted);max-width:60ch;margin-top:16px;font-size:18px}
-.rail{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:56px 0 0;list-style:none;padding:0}
-.rail::before{content:"";position:absolute;left:8%;right:8%;top:38px;height:2px;background:linear-gradient(90deg,var(--patchmap),var(--shopcall),var(--loader),var(--trusstape),var(--standby));transform:scaleX(0);transform-origin:left;transition:transform 1.6s var(--ease) .2s}
+.rail{position:relative;display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin:56px 0 0;list-style:none;padding:0}
+.rail::before{content:"";position:absolute;left:6%;right:6%;top:38px;height:2px;background:linear-gradient(90deg,var(--patchmap),var(--cableruns),var(--shopcall),var(--loader),var(--trusstape),var(--standby),var(--readback));transform:scaleX(0);transform-origin:left;transition:transform 1.6s var(--ease) .2s}
 .rail.in::before{transform:scaleX(1)}
 .rail li{position:relative;text-align:center}
 .rail a{text-decoration:none}
 .rail img{width:76px;border-radius:22.5%;margin:0 auto 14px;position:relative;box-shadow:0 20px 40px -16px rgba(0,0,0,.8)}
 .rail .k{font-weight:700;font-size:15px}
 .rail .d{color:var(--muted);font-size:14px;margin-top:4px}
-@media (max-width:760px){.rail{grid-template-columns:1fr;gap:26px;padding-left:96px}.rail::before{left:37px;right:auto;top:8%;bottom:8%;width:2px;height:auto;background:linear-gradient(180deg,var(--patchmap),var(--shopcall),var(--loader),var(--trusstape),var(--standby));transform:scaleY(0);transform-origin:top}.rail.in::before{transform:scaleY(1)}.rail li{text-align:left}.rail img{position:absolute;left:-96px;top:-4px;margin:0}}
+@media (max-width:1000px) and (min-width:761px){.rail{gap:8px}.rail img{width:60px}.rail::before{top:30px}.rail .k{font-size:14px}.rail .d{font-size:13px}}
+@media (max-width:760px){.rail{grid-template-columns:1fr;gap:26px;padding-left:96px}.rail::before{left:37px;right:auto;top:6%;bottom:6%;width:2px;height:auto;background:linear-gradient(180deg,var(--patchmap),var(--cableruns),var(--shopcall),var(--loader),var(--trusstape),var(--standby),var(--readback));transform:scaleY(0);transform-origin:top}.rail.in::before{transform:scaleY(1)}.rail li{text-align:left}.rail img{position:absolute;left:-96px;top:-4px;margin:0}}
 
 /* app */
 .app{padding:16vh 0 8vh;position:relative}

@@ -1,6 +1,6 @@
 # BSI Apps
 
-The showcase page for BSI Production's app suite: ShopCall, StandBy, PatchMap, Loader and TrussTape.
+The showcase page for BSI Production's seven in-house apps: ShopCall, StandBy, PatchMap and Loader, plus the specialist tools CableRuns, ReadBack and TrussTape.
 
 Static site, one `index.html` plus `img/`. No build step. Hosted on GitHub Pages.
 

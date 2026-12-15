@@ -6,3 +6,5 @@ dist/
 *.log
 capture/
 docs/
+img/r11/
+.impeccable/

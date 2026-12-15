@@ -6,309 +6,356 @@
 <title>BSI Apps</title>
 <meta name="description" content="How BSI Production runs your event: seven in-house apps that carry one plan from the shop to the last cue.">
 <meta property="og:title" content="BSI Apps">
-<meta property="og:description" content="Draw the plan. Measure the cable. Order the gear. Pack the truck. Hang the lights. Call the show. Read the comms.">
-<meta property="og:image" content="img/ld-colour.jpg">
+<meta property="og:description" content="Plan the rig. Measure the cable. Order the gear. Pack the truck. Hang the lights. Call the show. Read the comms.">
+<meta property="og:image" content="img/ld-truck.webp">
+<meta name="theme-color" content="#08090B">
 <link rel="icon" href="favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
 <nav class="nav" aria-label="Apps"><div class="wrap">
-  <a class="brand" href="#top"><img src="img/bsi-mark-white.png" alt="BSI"><span>Apps</span></a>
+  <a class="brand" href="#top"><img src="img/bsi-mark-white.png" alt="BSI" width="300" height="204" decoding="async"><span>Apps</span></a>
   <ul>
-    <li><a href="#patchmap">PatchMap</a></li><li><a href="#cableruns">CableRuns</a></li><li><a href="#shopcall">ShopCall</a></li><li><a href="#loader">Loader</a></li>
-    <li><a href="#trusstape">TrussTape</a></li><li><a href="#standby">StandBy</a></li><li><a href="#readback">ReadBack</a></li><li><a href="#faq">FAQ</a></li>
+    <li><a class="l" href="#shopcall"><img src="img/icon-shopcall.webp" alt="" width="192" height="192" decoding="async">ShopCall</a></li>
+    <li><a class="l" href="#standby"><img src="img/icon-standby.webp" alt="" width="192" height="192" decoding="async">StandBy</a></li>
+    <li><a class="l" href="#patchmap"><img src="img/icon-patchmap.webp" alt="" width="192" height="192" decoding="async">PatchMap</a></li>
+    <li><a class="l" href="#loader"><img src="img/icon-loader.webp" alt="" width="192" height="192" decoding="async">Loader</a></li>
+    <li><a class="l" href="#tools">More</a></li>
+    <li class="x"><a class="l" href="#faq">FAQ</a></li>
   </ul>
 </div></nav>
 
-<header class="hero" id="top"><div class="wrap">
-  <p class="eyebrow">BSI Production · How we run your event</p>
-  <h1 id="h1"><span class="w">Run</span> <span class="w">the</span> <span class="w">whole</span> <span class="w">show</span> <span class="w">like</span> <span class="w">clockwork.</span></h1>
-  <p class="lede">Seven apps carry your event from BSI's shop to the last cue on stage. The shop is the warehouse where all the gear lives between events. Everyone on the crew sees the same plan, live, on whatever screen they're holding.</p>
-  <p class="note">BSI builds these in-house for its own crew. They aren't for sale; they're part of every event BSI runs.</p>
-  <div class="icons">
-    <a href="#patchmap"><img src="img/icon-patchmap.png" alt=""><span class="n">PatchMap</span><span class="v">Plan</span></a>
-    <a href="#cableruns"><img src="img/icon-cableruns.png" alt=""><span class="n">CableRuns</span><span class="v">Measure</span></a>
-    <a href="#shopcall"><img src="img/icon-shopcall.png" alt=""><span class="n">ShopCall</span><span class="v">Order &amp; crew</span></a>
-    <a href="#loader"><img src="img/icon-loader.png" alt=""><span class="n">Loader</span><span class="v">Pack</span></a>
-    <a href="#trusstape"><img src="img/icon-trusstape.png" alt=""><span class="n">TrussTape</span><span class="v">Hang</span></a>
-    <a href="#standby"><img src="img/icon-standby.png" alt=""><span class="n">StandBy</span><span class="v">Call</span></a>
-    <a href="#readback"><img src="img/icon-readback.png" alt=""><span class="n">ReadBack</span><span class="v">Comms</span></a>
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1 id="h1"><span class="w">Run</span> <span class="w">the</span> <span class="w">whole</span> <span class="w">show</span> <span class="w">like</span> <span class="w">clockwork.</span></h1>
+    <div class="sub">
+      <p class="lede">Seven apps carry your event from BSI's shop, the warehouse where all the gear lives, to the last cue on stage. Everyone on the crew works from the same plan, live, on whatever screen they're holding.</p>
+      <p class="note"><b>Not for sale.</b> BSI builds these for its own crew, and they come with every event BSI runs.</p>
+    </div>
   </div>
-</div>
-<div class="mosaic" aria-hidden="true"><div class="row" id="mosaic">
-  <div class="m"><img src="img/tt-tape-close.jpg" alt=""></div>
-  <div class="m"><img src="img/ld-colour.jpg" alt=""></div>
-  <div class="m"><img src="img/sb-display.jpg" alt=""></div>
-  <div class="m"><img src="img/sc-walls.jpg" alt=""></div>
-  <div class="m"><img src="img/pm-zoom.jpg" alt=""></div>
-  <div class="m"><img src="img/rb-feed.jpg" alt=""></div>
-  <div class="m"><img src="img/sc-wall.jpg" alt=""></div>
-  <div class="m"><img src="img/cr-plan.jpg" alt=""></div>
-  <div class="m"><img src="img/sb-standby.jpg" alt=""></div>
-</div></div>
+  <div class="stage hero-stage lit" style="--ar:1440/800;--mar:390/620;--lx:62%;--ly:55%">
+    <figure class="el bare" style="--x:47%;--y:2%;--w:64%;--z:1;--mx:-10%;--my:0%;--mw:120%" data-d="-.05"><img src="img/ld-truck.webp" alt="Loader's 3D plan of a 26-foot box truck packed with the concert's 63 road cases, each colored by what is inside." fetchpriority="high" width="2400" height="1744" decoding="async"></figure>
+    <figure class="el paper" style="--x:3%;--y:24%;--w:39%;--z:2;--r:-5deg;--mx:-16%;--my:50%;--mw:64%;--mr:-6deg" data-d=".05"><img src="img/pm-sheet-e02.webp" alt="A printed PatchMap one-line drawing for front of house, with every cable numbered and the BSI title block." width="1100" height="847" decoding="async"></figure>
+    <figure class="el tablet mh" style="--x:27%;--y:40%;--w:41%;--z:3" data-d=".02"><div class="dev"><img src="img/kiosk-home.webp" alt="The ShopCall shop tablet: today's gigs, maintenance due and quick buttons for the shop floor." width="2000" height="1124" decoding="async"></div></figure>
+    <figure class="el phone lead" style="--x:71%;--y:22%;--w:14.5%;--z:4;--mx:34%;--my:12%;--mw:58%" data-d="-.02"><div class="dev"><img src="img/ph-today.webp" alt="ShopCall on a phone in its Festival theme: two jobs now, an intake 30 of 48 checked in and the concert's pull at 36 of 54." width="780" height="1688" decoding="async"></div></figure>
+  </div>
 </header>
 
+<!-- ============ 01 ShopCall ============ -->
+<section class="chapter" id="shopcall" style="--accent:var(--shopcall)"><div class="wrap">
+  <div class="chead">
+    <div class="tag" data-reveal><img src="img/icon-shopcall.webp" alt="" width="192" height="192" loading="lazy" decoding="async"><span class="n">01</span><span class="t">ShopCall</span></div>
+    <h2 data-reveal>Run the shop <em>off paper.</em></h2>
+    <p class="lede" data-reveal>Everything your event uses lives on BSI's shelves until show day. ShopCall plans all of it: the gear, the crew, the trucks and the schedule, on one page per event that everyone sees live.</p>
+  </div>
+
+  <div class="scenes">
+    <div class="scene wide">
+      <div class="txt two" data-reveal><div><p class="k">The gig page</p><h3>Put the whole event on one page.</h3></div>
+        <p>The order, the pull, the crew, the truck, the schedule, the patch, the LED wall and the files. A rail across the top tracks it from order to check-in.</p></div>
+      <div class="stage" style="--ar:1440/940;--mar:390/680">
+        <figure class="el card lead" style="--x:3%;--y:0%;--w:92%;--z:2;--mx:0%;--my:0%;--mw:240%" data-d=".03"><img src="img/sc-gig-head.webp" alt="The top of the gig page for Concert @ TAGS Summer Stage: a rail from order to check-in, with 36 of 54 lines pulled, 4 of 13 crew confirmed and 10 cases on 2 trucks." width="2688" height="807" loading="lazy" decoding="async"></figure>
+        <figure class="el card mh" style="--x:76%;--y:44%;--w:22%;--z:3" data-d="-.04"><img src="img/sc-gig-everything.webp" alt="The Everything for this gig list: shop order, pull, intake, call sheet, production schedule, patch, truck plan, LED wall, sub-rentals, carry-overs, labels and the Drive folder." width="1060" height="1522" loading="lazy" decoding="async"></figure>
+        <figure class="el card" style="--x:5%;--y:45%;--w:36%;--z:4;--mx:0%;--my:46%;--mw:133%" data-d="-.01"><img src="img/sc-gig-crew.webp" alt="The gig's crew list, led by Robin Tate: four confirmed, one asked with no answer yet, and one who can't make one of two days." width="1200" height="802" loading="lazy" decoding="async"></figure>
+        <figure class="el card mh" style="--x:43%;--y:52%;--w:32%;--z:5" data-d="-.06"><img src="img/sc-gig-days.webp" alt="Day by day: a 48-foot trailer and a 26-foot box truck, crew call 10 AM to 6 PM on Friday and noon to 11 PM on Saturday." width="1200" height="608" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene split">
+      <div class="txt" data-reveal><p class="k">The order</p><h3>Type what you need.</h3>
+        <p>Type a number and part of a name, like <q>2 hdl30</q> for two HDL30 speakers. Every line shows how many are free on your dates, so a shortage is flagged before the truck is packed.</p></div>
+      <div class="stage" style="--ar:930/640;--mar:390/560">
+        <figure class="el card mh" style="--x:27%;--y:4%;--w:78%;--z:1" data-d=".03"><img src="img/sc-order-lines.webp" alt="The audio section of the order: nine lines, each with its quantity, spares, case and how many are free, and one line flagged two short." width="1984" height="1234" loading="lazy" decoding="async"></figure>
+        <figure class="el card sm lead" style="--x:0%;--y:16%;--w:26%;--z:3;--mx:8%;--my:2%;--mw:72%" data-d="-.04"><img src="img/sc-order-add.webp" alt="The Add box with 2 hdl30 typed, listing five matching items with how many are free and how many are already on the order." width="720" height="1254" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene wide">
+      <div class="txt two" data-reveal><div><p class="k">On the phone</p><h3>Pull it, load it, check it back in.</h3></div>
+        <p>Pulling means taking the gear off the shelves. The crew pull the order item by item on their phones, load the truck case by case, then check it all back in and log any damage.</p></div>
+      <div class="stage lit" style="--ar:1440/780;--mar:390/640;--lx:48%;--ly:45%">
+        <figure class="el phone mh" style="--x:20%;--y:20%;--w:15.5%;--z:1" data-d=".05"><div class="dev"><img src="img/ph-today.webp" alt="The Today screen on a phone: an intake 30 of 48 checked in and the concert's pull at 36 of 54." width="780" height="1688" loading="lazy" decoding="async"></div></figure>
+        <figure class="el phone lead" style="--x:33%;--y:3%;--w:17.5%;--z:3;--mx:2%;--my:3%;--mw:68%" data-d="-.03"><div class="dev"><img src="img/ph-pull.webp" alt="Pulling the concert's order on a phone: 36 of 54 pulled, 18 left, item by item." width="780" height="1688" loading="lazy" decoding="async"></div></figure>
+        <figure class="el phone mh" style="--x:49.5%;--y:13%;--w:16.5%;--z:2" data-d=".02"><div class="dev"><img src="img/ph-pull-truck.webp" alt="Loading the truck on a phone in truck order: case 301 fully loaded and case 302 next." width="780" height="1688" loading="lazy" decoding="async"></div></figure>
+        <figure class="el phone" style="--x:64.5%;--y:25%;--w:15%;--z:1;--mx:58%;--my:9%;--mw:62%" data-d=".06"><div class="dev"><img src="img/ph-intake.webp" alt="Checking the gear back in on a phone after the show: 48 of 54 lines checked in, one missing and one damaged." width="780" height="1688" loading="lazy" decoding="async"></div></figure>
+      </div>
+    </div>
+
+    <div class="scene split rev">
+      <div class="txt" data-reveal><p class="k">The shop tablet</p><h3>Scan a case onto the truck.</h3>
+        <p>A tablet on the shop wall shows today's gigs and what's due for maintenance. It takes a barcode scanner: scan a case label and it's loaded on the truck.</p></div>
+      <div class="stage" style="--ar:930/680;--mar:390/480">
+        <figure class="el tablet mh" style="--x:40%;--y:3%;--w:56%;--z:1" data-d=".05"><div class="dev"><img src="img/kiosk-pull.webp" alt="The shop tablet's pull screen for the concert, with one line opened to set the quantity, swap it or change its case." width="1400" height="787" loading="lazy" decoding="async"></div></figure>
+        <figure class="el tablet lead" style="--x:0%;--y:22%;--w:78%;--z:2;--mx:0%;--my:6%;--mw:104%" data-d="-.01"><div class="dev"><img src="img/kiosk-home.webp" alt="The shop tablet's home screen: four of today's gigs, three maintenance jobs due and quick buttons for the shop floor." width="2000" height="1124" loading="lazy" decoding="async"></div></figure>
+        <figure class="el card" style="--x:46%;--y:70%;--w:50%;--z:4;--mx:0%;--my:56%;--mw:100%" data-d="-.06"><img src="img/kiosk-gigcard.webp" alt="The concert's card on the shop tablet: pulling, 36 of 54 pulled, loads in Friday, Sep 11." width="1200" height="549" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene split">
+      <div class="txt" data-reveal><p class="k">The crew</p><h3>Call the crew. See who's in.</h3>
+        <p>Each day of the event gets a call sheet. Every crew member answers <q>Can make it</q> or <q>Can't make it</q> from their own page, and the office sees who's confirmed.</p></div>
+      <div class="stage" style="--ar:930/780;--mar:390/600">
+        <figure class="el card mh" style="--x:38%;--y:6%;--w:68%;--z:1" data-d=".05"><img src="img/sc-call-timeline.webp" alt="Friday's crew timeline from 8 AM to midnight, one bar per person, colored by department." width="1800" height="1158" loading="lazy" decoding="async"></figure>
+        <figure class="el card mh" style="--x:2%;--y:0%;--w:44%;--z:2" data-d="-.01"><img src="img/sc-call-day.webp" alt="The call sheet for Friday's load-in, 10 AM to 6 PM: 13 roles across audio, lighting, video, staging and management, with one lighting role still open." width="1284" height="1688" loading="lazy" decoding="async"></figure>
+        <figure class="el card mh" style="--x:26%;--y:76%;--w:56%;--z:3" data-d="-.03"><img src="img/sc-call-needs.webp" alt="Needs you: four people need their call sent again, and one name looks like someone already on the roster." width="1300" height="352" loading="lazy" decoding="async"></figure>
+        <figure class="el phone" style="--x:73%;--y:26%;--w:21%;--z:4;--mx:15%;--my:2%;--mw:70%" data-d="-.07"><div class="dev"><img src="img/ph-me.webp" alt="Casey Park's own page on a phone: an A2 call for Friday, Sep 11, 10 AM to 6 PM, with Can make it and Can't make it buttons." width="780" height="1688" loading="lazy" decoding="async"></div></figure>
+      </div>
+    </div>
+
+    <div class="scene wide">
+      <div class="txt two" data-reveal><div><p class="k">The advance sheet</p><h3>Send the tour one clean sheet.</h3></div>
+        <p>The advance is the planning with the artist's team before the show. ShopCall makes one sheet for their tour manager, with the schedule, the crew and who to call. It goes out as a PDF and shows what changed since it was sent.</p></div>
+      <div class="stage" style="--ar:1440/860;--mar:390/660">
+        <figure class="el card mh" style="--x:2%;--y:0%;--w:60%;--z:3" data-d="-.03"><img src="img/sc-advance-head.webp" alt="The advance sheet header for the concert: two changes from the order, the PDF saved, and eight gear lines with two flagged." width="2592" height="700" loading="lazy" decoding="async"></figure>
+        <figure class="el card lead" style="--x:2%;--y:29%;--w:60%;--z:2;--mx:0%;--my:0%;--mw:240%" data-d=".03"><img src="img/sc-advance-schedule.webp" alt="The advance schedule's two days: Friday's pre-rig and Saturday's show day, from crew call to the end of the day." width="2000" height="1381" loading="lazy" decoding="async"></figure>
+        <figure class="el card mh" style="--x:64%;--y:29%;--w:35%;--z:4" data-d="-.06"><img src="img/sc-advance-crew.webp" alt="The BSI crew on the advance sheet: ten people by department, each with a role and a contact line." width="1800" height="1218" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene wide">
+      <div class="txt two" data-reveal><div><p class="k">LED walls</p><h3>Plan the video wall tile by tile.</h3></div>
+        <p>Size the wall and see its weight and power. Plan how every data cable runs, then export the drawings and the test patterns.</p></div>
+      <div class="stage" style="--ar:1440/660;--mar:390/520">
+        <figure class="el card" style="--x:4%;--y:4%;--w:55%;--z:2;--mx:0%;--my:0%;--mw:128%" data-d=".03"><img src="img/sc-wall-pattern.webp" alt="The test pattern for the 72-tile upstage wall, at 1536 by 768 pixels, with every tile numbered." width="1420" height="710" loading="lazy" decoding="async"></figure>
+        <figure class="el card mh" style="--x:52%;--y:50%;--w:34%;--z:3" data-d="-.03"><img src="img/sc-wall-grid.webp" alt="The wall plan, 12 tiles wide by 6 high, numbered along the snaking data cable and split across two processor outputs of 42 and 30 tiles." width="1082" height="578" loading="lazy" decoding="async"></figure>
+        <figure class="el card" style="--x:68%;--y:0%;--w:28%;--z:4;--mx:0%;--my:52%;--mw:96%" data-d="-.07"><img src="img/sc-wall-numbers.webp" alt="The numbers for the upstage wall: 72 of 126 tiles, 1,159 lb, 18.7 kW at most on 8 circuits, 2 outputs and 9 cases." width="1060" height="630" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene wide">
+      <div class="txt two" data-reveal><div><p class="k">The big picture</p><h3>See every gig, coming and going.</h3></div>
+        <p>A calendar shows each gig's prep, load-in, show and return. A big screen in the shop shows every event going out and coming back.</p></div>
+      <div class="stage" style="--ar:1440/900;--mar:390/800">
+        <figure class="el tv mh" style="--x:54%;--y:4%;--w:44%;--z:2" data-d=".01"><div class="dev"><img src="img/sc-shopwall.webp" alt="The shop's big screen: three pulls in progress including the concert at 36 of 54, an intake at 30 of 48, five maintenance tasks due and shop notes." width="2400" height="1350" loading="lazy" decoding="async"></div></figure>
+        <figure class="el card lead" style="--x:4%;--y:2%;--w:48%;--z:3;--mx:0%;--my:0%;--mw:160%" data-d="-.04"><img src="img/sc-cal-month.webp" alt="The September shop calendar, with bars for each gig's prep, load-in, time on site and return." width="1400" height="1742" loading="lazy" decoding="async"></figure>
+        <figure class="el card mh" style="--x:54%;--y:50%;--w:44%;--z:4" data-d="-.07"><img src="img/sc-today-jobs.webp" alt="The office's Today view: the concert pull at 36 of 54 with 18 lines left, an intake at 30 of 48, and two items that need attention." width="1800" height="807" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ 02 StandBy ============ -->
+<section class="chapter" id="standby" style="--accent:var(--standby)"><div class="wrap">
+  <div class="chead">
+    <div class="tag" data-reveal><img src="img/icon-standby.webp" alt="" width="192" height="192" loading="lazy" decoding="async"><span class="n">02</span><span class="t">StandBy</span></div>
+    <h2 data-reveal>Every GO <em>on the Space bar.</em></h2>
+    <p class="lede" data-reveal>A live show runs on cues: the moment the lights change, a video rolls, a speaker walks on. The show caller says GO for each one. In StandBy the caller presses the Space bar, and everyone backstage sees where the show is, what's next and whether it's on time.</p>
+  </div>
+  <div class="scenes">
+    <div class="scene split">
+      <div class="txt" data-reveal><p class="k">Running order</p><h3>Build the running order.</h3>
+        <p>Every cue, how long it runs and when it starts, in one grid grouped into sections. Times add up as you type, and a cue that can't make its set time is flagged long before the show.</p></div>
+      <div class="stage" style="--ar:930/660;--mar:390/500">
+        <figure class="el card" style="--x:10%;--y:4%;--w:88%;--z:1;--mx:0%;--my:0%;--mw:166%" data-d=".03"><img src="img/sb-builder.webp" alt="The running order for Concert @ TAGS Summer Stage: pre-show calls, doors and the show, each cue with its length, start, end and who's involved." width="1850" height="1262" loading="lazy" decoding="async"></figure>
+        <figure class="el card sm" style="--x:0%;--y:60%;--w:19%;--z:3;--mx:4%;--my:66%;--mw:34%" data-d="-.06"><img src="img/sb-go.webp" alt="The big green GO key: press Space." width="300" height="270" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene split rev">
+      <div class="txt" data-reveal><p class="k">The caller</p><h3>Standby. GO.</h3>
+        <p>The next cue waits in amber, on standby, naming each department it needs. Press Space and it goes live in green, with its clock running and the next cue lined up behind it.</p></div>
+      <div class="stage" style="--ar:930/580;--mar:390/400;--lx:40%">
+        <figure class="el card" style="--x:40%;--y:2%;--w:54%;--z:1;--mx:22%;--my:4%;--mw:76%" data-d=".05"><img src="img/sb-live.webp" alt="The live card: cue 6, Guest 2 and Guest 3 set, 23 seconds in with 24:37 to go." width="688" height="326" loading="lazy" decoding="async"></figure>
+        <figure class="el card" style="--x:6%;--y:38%;--w:62%;--z:2;--mx:2%;--my:40%;--mw:86%" data-d="-.04"><img src="img/sb-standby.webp" alt="The standby card: cue 7, blackout and headliner intro video, for audio, video, lighting and talent." width="738" height="326" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene wide">
+      <div class="txt two" data-reveal><div><p class="k">Every screen</p><h3>Change it once. Every screen follows.</h3></div>
+        <p>Speakers run long and doors open late. Change a cue and every phone and backstage screen updates. Crew scan a QR code, with nothing to install, and if the network drops, screens reconnect on their own.</p></div>
+      <div class="stage lit" style="--ar:1440/600;--mar:390/220;--lx:50%">
+        <figure class="el tv lead" style="--x:17%;--y:3%;--w:66%;--z:2;--mx:-3%;--my:4%;--mw:108%" data-d=".02"><div class="dev"><img src="img/sb-display.webp" alt="The backstage display: Show on time, the live cue with 24:31 left, and the blackout cue on standby." width="2000" height="892" loading="lazy" decoding="async"></div></figure>
+      </div>
+    </div>
+
+    <div class="scene split">
+      <div class="txt" data-reveal><p class="k">Teleprompter</p><h3>Keep the script and the cues in step.</h3>
+        <p>The script scrolls on a teleprompter in front of the speaker, and the caller sees how many lines are left before the next cue. Drag a Word or text file onto the prompter to open a script.</p></div>
+      <div class="stage" style="--ar:930/640;--mar:390/330;--lx:45%">
+        <figure class="el tv" style="--x:6%;--y:4%;--w:76%;--z:2;--mx:-4%;--my:4%;--mw:108%" data-d=".02"><div class="dev"><img src="img/sb-preview.webp" alt="The teleprompter: Good evening, Summer Stage, with the cue 3 marker in the script." width="1388" height="1042" loading="lazy" decoding="async"></div></figure>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ 03 PatchMap ============ -->
+<section class="chapter" id="patchmap" style="--accent:var(--patchmap)"><div class="wrap">
+  <div class="chead">
+    <div class="tag" data-reveal><img src="img/icon-patchmap.webp" alt="" width="192" height="192" loading="lazy" decoding="async"><span class="n">03</span><span class="t">PatchMap</span></div>
+    <h2 data-reveal>Draw the rig <em>once.</em></h2>
+    <p class="lede" data-reveal>The rig is every piece of gear an event needs and the cables that connect it. A technician draws it once in PatchMap, and that drawing becomes the paperwork, the labels and the gear order.</p>
+  </div>
+  <div class="scenes">
+    <div class="scene wide">
+      <div class="txt two" data-reveal><div><p class="k">The drawing</p><h3>Drag in the gear. Click to connect it.</h3></div>
+        <p>Pick from a library of the gear BSI owns, each with its real connections. Click one connector, then another, and the cable is drawn and numbered.</p></div>
+      <div class="stage" style="--ar:1440/820;--mar:390/740;--lx:35%">
+        <figure class="el card mh" style="--x:53%;--y:0%;--w:54%;--z:1" data-d=".06"><img src="img/pm-draw-zone.webp" alt="The monitor world zone, laid out by signal flow with every cable labelled." width="2000" height="1101" loading="lazy" decoding="async"></figure>
+        <figure class="el card lead" style="--x:4%;--y:4%;--w:54%;--z:2;--mx:0%;--my:0%;--mw:180%" data-d=".01"><img src="img/pm-draw-iem.webp" alt="The PatchMap drawing zoomed on the monitor console, its eight outputs cabled A-009 to A-016 into the eight in-ear transmitters, one per artist mix." width="1832" height="1280" loading="lazy" decoding="async"></figure>
+        <figure class="el card mh" style="--x:34%;--y:62%;--w:70%;--z:3" data-d="-.04"><img src="img/pm-draw-stage.webp" alt="The stage: the DJ mixer, the wireless receiver rack and the stage rack, with labelled cables between them." width="2200" height="622" loading="lazy" decoding="async"></figure>
+        <figure class="el card sm" style="--x:73%;--y:14%;--w:23%;--z:4;--mx:8%;--my:60%;--mw:80%" data-d="-.08"><img src="img/pm-open.webp" alt="PatchMap's opening card offering to resume Concert @ TAGS Summer Stage." width="880" height="680" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene wide">
+      <div class="txt two" data-reveal><div><p class="k">The drawing set</p><h3>Print the whole drawing set.</h3></div>
+        <p>A bound set comes out of the same plan: one-line drawings, each showing one system with every cable numbered, with title blocks, rack elevations, a cover and contents.</p></div>
+      <div class="stage" style="--ar:1440/880;--mar:390/560;--lx:50%">
+        <figure class="el paper mh" style="--x:3%;--y:12%;--w:17%;--z:1;--r:-8deg" data-d=".06"><img src="img/pm-sheet-cover.webp" alt="The cover of the show binder for Concert @ TAGS Summer Stage." width="800" height="1035" loading="lazy" decoding="async"></figure>
+        <figure class="el paper" style="--x:13%;--y:2%;--w:34%;--z:2;--r:-4deg;--mx:-12%;--my:4%;--mw:80%;--mr:-4deg" data-d=".04"><img src="img/pm-sheet-e01.webp" alt="One-line sheet E-01 for the stage, with every cable ID and the BSI title block." width="1100" height="847" loading="lazy" decoding="async"></figure>
+        <figure class="el paper mh" style="--x:39%;--y:8%;--w:34%;--z:3;--r:2deg" data-d=".02"><img src="img/pm-sheet-e03.webp" alt="One-line sheet E-03 for the PA: line arrays, subs and front fills with their speaker and network runs." width="1100" height="847" loading="lazy" decoding="async"></figure>
+        <figure class="el paper" style="--x:67%;--y:0%;--w:34%;--z:2;--r:6deg;--mx:34%;--my:14%;--mw:80%;--mr:5deg" data-d=".05"><img src="img/pm-sheet-e04.webp" alt="One-line sheet E-04 for monitor world: the monitor console, in-ear rack, amp rack and monitor switch." width="1100" height="847" loading="lazy" decoding="async"></figure>
+        <figure class="el paper" style="--x:55%;--y:24%;--w:19%;--z:5;--r:-2deg;--mx:52%;--my:34%;--mw:44%" data-d="-.05"><img src="img/pm-sheet-detail.webp" alt="A close-up of sheet E-02: the FOH network switch, LED processor and console with cable IDs on every port, beside the title block." width="1100" height="1740" loading="lazy" decoding="async"></figure>
+        <figure class="el paper" style="--x:4%;--y:67%;--w:72%;--z:4;--r:-1deg;--mx:-6%;--my:80%;--mw:104%" data-d="-.02"><img src="img/pm-sheet-racks.webp" alt="Front elevations of the show's five racks, every unit labelled in its rack space." width="2400" height="466" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene split rev">
+      <div class="txt" data-reveal><p class="k">Show paperwork</p><h3>Every list, from the same plan.</h3>
+        <p>The input list, the wireless frequency schedule, and a cable schedule with an ID for every cable, like A-001. Two mics set to the same frequency get flagged.</p></div>
+      <div class="stage" style="--ar:930/720;--mar:390/540">
+        <figure class="el card mh" style="--x:-4%;--y:0%;--w:96%;--z:1" data-d=".06"><img src="img/pm-cables.webp" alt="The cable schedule for analog audio: IDs A-001 to A-012, where each cable starts and ends, its type, length and label." width="2000" height="683" loading="lazy" decoding="async"></figure>
+        <figure class="el paper mh" style="--x:4%;--y:17%;--w:40%;--z:2;--r:-4deg;--mx:0%;--my:2%;--mw:60%" data-d=".03"><img src="img/pm-sheet-inputs.webp" alt="The printed input list: every console input with its source, mic, wireless channel and stage box." width="1000" height="1068" loading="lazy" decoding="async"></figure>
+        <figure class="el paper" style="--x:40%;--y:24%;--w:38%;--z:3;--r:3deg;--mx:4%;--my:2%;--mw:80%;--mr:2deg" data-d="-.01"><img src="img/pm-sheet-rf.webp" alt="The printed RF schedule: each wireless channel with its frequency, transmitter, group and pack." width="1000" height="1042" loading="lazy" decoding="async"></figure>
+        <figure class="el card" style="--x:4%;--y:78%;--w:96%;--z:4;--mx:0%;--my:68%;--mw:200%" data-d="-.05"><img src="img/pm-rf-table.webp" alt="The Inputs and RF table: six wireless channels, each with its source, mic, frequency in MHz, transmitter and color." width="2000" height="367" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene split">
+      <div class="txt" data-reveal><p class="k">To the shop</p><h3>Send the gear list to the shop.</h3>
+        <p>The gear list goes straight to ShopCall with live stock beside it. Anything the shop is short of is flagged: here the show needs four monitor cases and the shop has three.</p></div>
+      <div class="stage" style="--ar:930/640;--mar:390/540">
+        <figure class="el card" style="--x:8%;--y:4%;--w:100%;--z:1;--mx:0%;--my:0%;--mw:200%" data-d=".03"><img src="img/pm-shop-order.webp" alt="The shop order built from the drawing: each line matched to the shop's stock, with how many are needed and how many the shop has." width="2000" height="838" loading="lazy" decoding="async"></figure>
+        <figure class="el card sm lead" style="--x:0%;--y:58%;--w:58%;--z:3;--mx:0%;--my:60%;--mw:100%" data-d="-.05"><img src="img/pm-send-check.webp" alt="Check before sending: cables with no length, gear not yet linked to stock, and the monitor cases, needs 4, have 3." width="1120" height="514" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene wide">
+      <div class="txt two" data-reveal><div><p class="k">And the small things</p><h3>Labels, the network, what's left.</h3></div>
+        <p>Cable labels for the label printer, the show's network plan, and a list of what's still to do before load-in.</p></div>
+      <div class="stage" style="--ar:1440/560;--mar:390/480">
+        <figure class="el card mh" style="--x:40%;--y:4%;--w:64%;--z:1" data-d=".05"><img src="img/pm-vlans.webp" alt="The network tab: the show's two VLANs, Dante on VLAN 10 and control on VLAN 30, and the first Dante addresses." width="2000" height="687" loading="lazy" decoding="async"></figure>
+        <figure class="el card" style="--x:10%;--y:18%;--w:34%;--z:2;--mx:0%;--my:0%;--mw:115%" data-d=".01"><img src="img/pm-labels.webp" alt="The export for a label printer: cable wraps, panel strips and power cord labels." width="1280" height="782" loading="lazy" decoding="async"></figure>
+        <figure class="el card sm" style="--x:35%;--y:56%;--w:22%;--z:3;--mx:24%;--my:56%;--mw:72%" data-d="-.06"><img src="img/pm-todo.webp" alt="This rig: 44 devices, 5 racks, 69 cables, 48 of 69 patched on site, and three things still to do." width="720" height="436" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ 04 Loader ============ -->
+<section class="chapter black" id="loader" style="--accent:var(--loader)"><div class="wrap">
+  <div class="chead">
+    <div class="tag" data-reveal><img src="img/icon-loader.webp" alt="" width="192" height="192" loading="lazy" decoding="async"><span class="n">04</span><span class="t">Loader</span></div>
+    <h2 data-reveal>Pack the truck <em>before anyone lifts a case.</em></h2>
+    <p class="lede" data-reveal>Everything for a show travels in road cases: sturdy boxes on wheels, some heavy, some fragile, some that can't be stacked. Loader plans where each one goes in the truck, in 3D, before the crew starts loading.</p>
+  </div>
+  <div class="scenes">
+    <div class="scene wide">
+      <div class="txt two" data-reveal><div><p class="k">The truck</p><h3>See every case before it moves.</h3></div>
+        <p>A real load: 63 cases in a 26-foot box truck, colored by what's inside. Loader blocks unsafe stacks and finds the smallest truck that fits.</p></div>
+      <div class="stage lit" style="--ar:1440/1000;--mar:390/520;--lx:50%;--ly:40%">
+        <figure class="el bare" style="--x:18%;--y:-2%;--w:66%;--z:1;--mx:-16%;--my:0%;--mw:132%" data-d=".02"><img src="img/ld-truck.webp" alt="A 3D view of a 26-foot box truck packed with 63 road cases for the concert, each colored by what is inside and numbered in loading order." width="2400" height="1744" loading="lazy" decoding="async"></figure>
+        <figure class="el card" style="--x:3%;--y:22%;--w:15%;--z:3;--mx:0%;--my:52%;--mw:48%" data-d="-.06"><img src="img/ld-legend.webp" alt="The color key: speakers 17, amp racks 4, video wall 13, rigging 6 and the other departments, each with its case count." width="480" height="590" loading="lazy" decoding="async"></figure>
+        <figure class="el bare mh" style="--x:30%;--y:70%;--w:58%;--z:2;--mx:30%;--my:76%;--mw:76%" data-d="-.03"><img src="img/ld-truck-above.webp" alt="The same truck seen from above, 63 numbered cases from the nose to the doors, with the curb and street sides marked." width="2400" height="958" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene split">
+      <div class="txt" data-reveal><p class="k">Labels</p><h3>Label every case for the event.</h3>
+        <p>Every case gets a numbered label in the event's tape color, with a code the shop scans as it goes on the truck. Two cases that travel stacked share one label.</p></div>
+      <div class="stage" style="--ar:930/700;--mar:390/460">
+        <figure class="el paper mh" style="--x:32%;--y:0%;--w:62%;--z:1;--r:4deg" data-d=".05"><img src="img/ld-label-sheet.webp" alt="A printed half-sheet of six pack labels for the concert, including subwoofers and stacked video wall pairs." width="1500" height="1159" loading="lazy" decoding="async"></figure>
+        <figure class="el paper" style="--x:0%;--y:28%;--w:55%;--z:3;--r:-5deg;--mx:0%;--my:4%;--mw:92%" data-d=".01"><img src="img/ld-label-stack.webp" alt="One label for a stacked pair of video wall cases, number 33, with a green tape stripe and a scan code." width="1100" height="567" loading="lazy" decoding="async"></figure>
+        <figure class="el paper mh" style="--x:8%;--y:63%;--w:45%;--z:2;--r:3deg" data-d=".03"><img src="img/ld-label-single.webp" alt="A label for case 18, the 32-channel split, with its green tape stripe, truck number and scan code." width="1100" height="567" loading="lazy" decoding="async"></figure>
+        <figure class="el paper" style="--x:47%;--y:56%;--w:50%;--z:4;--r:-2deg;--mx:8%;--my:46%;--mw:92%;--mr:3deg" data-d="-.05"><img src="img/ld-label-sub.webp" alt="A label for case 22, a dual 18-inch subwoofer, with a green tape stripe and scan code." width="1100" height="567" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene split rev">
+      <div class="txt" data-reveal><p class="k">Load in, load out</p><h3>Hand the crew a checklist, not a guess.</h3>
+        <p>Every case in loading order, ticked off as it goes on. The load-out plan sets the strike order, what comes down first when the show is taken apart.</p></div>
+      <div class="stage" style="--ar:930/660;--mar:390/760">
+        <figure class="el card mh" style="--x:54%;--y:0%;--w:30%;--z:1" data-d=".06"><img src="img/ld-open.webp" alt="Loader's opening card, offering to resume the concert, start a new load or start from a shop order." width="1040" height="848" loading="lazy" decoding="async"></figure>
+        <figure class="el card lead" style="--x:3%;--y:8%;--w:70%;--z:2;--mx:0%;--my:0%;--mw:180%" data-d=".01"><img src="img/ld-checklist.webp" alt="The loadout checklist for truck 1: the first ten cases in loading order with where each goes, seven ticked off." width="1900" height="1269" loading="lazy" decoding="async"></figure>
+        <figure class="el card" style="--x:58%;--y:36%;--w:40%;--z:3;--mx:0%;--my:58%;--mw:112%" data-d="-.05"><img src="img/ld-strike.webp" alt="Load out selected above the strike order: audio, video, cabling and misc, in the order they come down." width="1360" height="958" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="scene split">
+      <div class="txt" data-reveal><p class="k">From a past gig</p><h3>Start from a load that worked.</h3>
+        <p>Reuse the plan from a similar past event. Dashed outlines mark what this event doesn't have. Loader also learns from how the crew really packed past trucks.</p></div>
+      <div class="stage" style="--ar:930/690;--mar:390/300;--lx:50%">
+        <figure class="el bare" style="--x:0%;--y:0%;--w:100%;--z:1;--mx:-8%;--mw:116%" data-d=".02"><img src="img/ld-reuse.webp" alt="A 26-foot truck packed like a past gig: 25 of the concert's cases in that gig's spots, with yellow dashed outlines where the past gig had cases this one doesn't." width="2200" height="1622" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ Specialist tools ============ -->
+<section class="tools" id="tools"><div class="wrap">
+  <div class="head" data-reveal>
+    <p class="k" style="--accent:var(--muted)">Specialist tools</p>
+    <h2>Three smaller tools for specific jobs.</h2>
+  </div>
+
+  <div class="tool cr" id="cableruns" style="--accent:var(--cableruns)">
+    <div class="txt" data-reveal><p class="name"><img src="img/icon-cableruns.webp" alt="" width="192" height="192" loading="lazy" decoding="async">CableRuns</p>
+      <h3>Measure every cable run on the venue's own drawing.</h3>
+      <p>Click along the route on the venue's PDF. CableRuns adds 10% slack and rounds each run up to the lengths BSI stocks: here 180 ft measured becomes 225 ft, pulled as one 200 ft and two 50 ft cables.</p>
+      <p>Lengths are measured flat on the plan; rises and drops are added as extra. It runs on the Mac, and drawings are never uploaded.</p></div>
+    <div class="stage" style="--ar:900/600;--mar:390/480">
+      <figure class="el paper" style="--x:0%;--y:10%;--w:74%;--z:1;--r:-2deg;--mx:0%;--my:6%;--mw:140%" data-d=".03"><img src="img/cr-plan-r11.webp" alt="A sample hall audio plot with three cable runs drawn in teal: snake to FOH 156 feet 11, amps to the left speakers 30 feet 7, and amps to the right subs 37 feet 7." width="1948" height="1264" loading="lazy" decoding="async"></figure>
+      <figure class="el card sm pad" style="--x:66%;--y:0%;--w:27%;--z:3;--mx:30%;--my:6%;--mw:70%" data-d="-.04"><img src="img/cr-runs-r11.webp" alt="The runs list: 180 feet measured, 18 feet of slack, 27 feet extra, 225 feet of cable, pulled as one 200-foot and two 50-foot cables." width="594" height="908" loading="lazy" decoding="async"></figure>
+      <figure class="el card sm pad mh" style="--x:54%;--y:68%;--w:33%;--z:4;--mx:20%;--my:66%;--mw:60%" data-d="-.07"><img src="img/cr-allowance.webp" alt="The cable allowance: 10 percent slack, rounded up to stock lengths from 10 to 300 feet." width="594" height="378" loading="lazy" decoding="async"></figure>
+    </div>
+  </div>
+
+  <div class="pair">
+    <div class="tool" id="readback" style="--accent:var(--readback)">
+      <div class="stage" style="--ar:700/540;--mar:390/600">
+        <figure class="el card" style="--x:0%;--y:4%;--w:66%;--z:1;--mx:34%;--my:4%;--mw:100%" data-d=".03"><img src="img/rb-feed.webp" alt="The comms written out live in one feed: the stage manager, lighting, audio and video calling the headliner intro, Q7 GO and 7.5 GO." width="1560" height="1458" loading="lazy" decoding="async"></figure>
+        <figure class="el phone lead" style="--x:62%;--y:18%;--w:27%;--z:2;--mx:0%;--my:2%;--mw:66%" data-d="-.05"><div class="dev"><img src="img/rb-phone.webp" alt="The stage manager's channel on a phone: standby lights Q7, Q7 GO, standby 7.5, 7.5 GO." width="780" height="1624" loading="lazy" decoding="async"></div></figure>
+      </div>
+      <div data-reveal><p class="name"><img src="img/icon-readback.webp" alt="" width="192" height="192" loading="lazy" decoding="async">ReadBack</p>
+        <h3>Every word on comms, written out live.</h3>
+        <p>Comms is the headset intercom the crew talks on during a show. ReadBack turns every channel into live text on a Mac at the venue, with no internet, and anyone on the Wi-Fi can follow along on a phone.</p></div>
+    </div>
+    <div class="tool tt" id="trusstape" style="--accent:var(--trusstape)">
+      <div class="stage" style="--ar:500/380;--mar:390/300;--lx:45%">
+        <figure class="el paper" style="--x:2%;--y:8%;--w:84%;--z:1;--r:-3deg" data-d=".03"><img src="img/tt-close.webp" alt="A printed tape label: unit 1, channel 101, a Chauvet Rogue R2X Spot used as key light, 18 feet stage right." width="1700" height="914" loading="lazy" decoding="async"></figure>
+        <figure class="el paper" style="--x:46%;--y:44%;--w:50%;--z:2;--r:4deg" data-d="-.04"><img src="img/tt-head.webp" alt="The start of the tape: Truss 1, page 1 of 13, Concert @ TAGS Summer Stage." width="1250" height="914" loading="lazy" decoding="async"></figure>
+      </div>
+      <div data-reveal><p class="name"><img src="img/icon-trusstape.webp" alt="" width="192" height="192" loading="lazy" decoding="async">TrussTape</p>
+        <h3>Stick the lighting plan on the truss.</h3>
+        <p>Truss is the metal frame stage lights hang from. TrussTape prints the lighting plan as a full-size tape on a receipt printer: stick it on, and every label sits where its light hangs.</p></div>
+    </div>
+  </div>
+</div></section>
+
 <section class="flow"><div class="wrap">
-  <p class="eyebrow" data-reveal>One event, seven apps</p>
-  <h2 data-reveal>No more reprints. No more “which version is this?”</h2>
-  <p class="lede" data-reveal>Draw the plan. Measure the cable. Order the gear. Pack the truck. Hang the lights. Call the show. Read the comms. One plan, on every screen, from the first sketch to the final applause.</p>
-  <ol class="rail" data-reveal data-rail>
-    <li><a href="#patchmap"><img src="img/icon-patchmap.png" alt=""><div class="k">PatchMap</div><div class="d">Draw the plan</div></a></li>
-    <li><a href="#cableruns"><img src="img/icon-cableruns.png" alt=""><div class="k">CableRuns</div><div class="d">Measure the cable</div></a></li>
-    <li><a href="#shopcall"><img src="img/icon-shopcall.png" alt=""><div class="k">ShopCall</div><div class="d">Order the gear</div></a></li>
-    <li><a href="#loader"><img src="img/icon-loader.png" alt=""><div class="k">Loader</div><div class="d">Pack the truck</div></a></li>
-    <li><a href="#trusstape"><img src="img/icon-trusstape.png" alt=""><div class="k">TrussTape</div><div class="d">Hang the lights</div></a></li>
-    <li><a href="#standby"><img src="img/icon-standby.png" alt=""><div class="k">StandBy</div><div class="d">Call the show</div></a></li>
-    <li><a href="#readback"><img src="img/icon-readback.png" alt=""><div class="k">ReadBack</div><div class="d">Read the comms</div></a></li>
+  <p class="k" data-reveal style="--accent:var(--muted)">One event, seven apps</p>
+  <h2 data-reveal style="margin-top:14px">How one event moves through them.</h2>
+  <ol data-reveal>
+    <li><a href="#patchmap"><img src="img/icon-patchmap.webp" alt="" width="192" height="192" loading="lazy" decoding="async"><span class="v">Plan</span><span class="a">PatchMap</span></a></li>
+    <li><a href="#cableruns"><img src="img/icon-cableruns.webp" alt="" width="192" height="192" loading="lazy" decoding="async"><span class="v">Measure</span><span class="a">CableRuns</span></a></li>
+    <li><a href="#shopcall"><img src="img/icon-shopcall.webp" alt="" width="192" height="192" loading="lazy" decoding="async"><span class="v">Order</span><span class="a">ShopCall</span></a></li>
+    <li><a href="#loader"><img src="img/icon-loader.webp" alt="" width="192" height="192" loading="lazy" decoding="async"><span class="v">Pack</span><span class="a">Loader</span></a></li>
+    <li><a href="#trusstape"><img src="img/icon-trusstape.webp" alt="" width="192" height="192" loading="lazy" decoding="async"><span class="v">Hang</span><span class="a">TrussTape</span></a></li>
+    <li><a href="#standby"><img src="img/icon-standby.webp" alt="" width="192" height="192" loading="lazy" decoding="async"><span class="v">Call</span><span class="a">StandBy</span></a></li>
+    <li><a href="#readback"><img src="img/icon-readback.webp" alt="" width="192" height="192" loading="lazy" decoding="async"><span class="v">Comms</span><span class="a">ReadBack</span></a></li>
   </ol>
 </div></section>
 
-<section class="app" id="patchmap" style="--accent:var(--patchmap);--on-accent:#0F1A18"><div class="wrap">
-  <div class="app-head">
-    <img src="img/icon-patchmap.png" alt="" data-reveal>
-    <p class="eyebrow" data-reveal><b>1 · PatchMap</b> · Plan</p>
-    <h2 data-reveal>Draw the rig <em>once.</em></h2>
-    <p class="lede" data-reveal>The rig is every piece of gear an event needs: consoles, cameras, speakers, screens, and the cables that connect them. In PatchMap, a technician draws it once, and that drawing becomes the cable list, the labels, the packing list and the gear order.</p>
-  </div>
-  <div class="feats">
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">The drawing</div><h3>Drag in the gear. Click to connect it.</h3>
-        <p>Pick from a library of the gear BSI owns and drop it in place. Click one connection point, then another, and the cable is drawn.</p>
-        <ul><li>Every device comes with its real connections</li><li>It warns you when two plugs won't fit together</li></ul></div>
-      <div class="vis"><div class="shot"><img src="img/pm-zoom.jpg" alt="Close-up of the monitor console wired to each performer's in-ear transmitter" loading="lazy"></div></div>
-    </div>
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">The cable list</div><h3>Print the cable list and the labels.</h3>
-        <p>One line per cable: where it starts, where it ends and what it carries. On site, the crew ticks each one off as it's plugged in.</p></div>
-      <div class="vis"><div class="shot"><img src="img/pm-sheet.jpg" alt="Cable list, one line per cable" loading="lazy"></div></div>
-    </div>
-    <div class="feat has-sub">
-      <div class="txt" data-reveal><div class="k">The order</div><h3>Send the packing list straight to the shop.</h3>
-        <p>Everything the event needs, grouped by where it goes. One click sends it to ShopCall to become the gear order.</p></div>
-      <div class="vis"><div class="shot"><img src="img/pm-pack.jpg" alt="Packing list for an event" loading="lazy"></div>
-        <div class="shot sub" style="--w:400px;--b:-22%;--r:-6%"><img src="img/sc-frompm.jpg" alt="ShopCall with packing lists waiting from PatchMap" loading="lazy"></div></div>
-    </div>
-  </div>
-
-  <div class="why">
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><h4>Draw once, print everything</h4><p>The drawing, cable list, labels and packing list all come from the same plan.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v4M12 17h.01"/></svg></div><h4>Catches mistakes early</h4><p>Unlabeled cables and gear with nothing plugged in get flagged before load-in.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></div><h4>Labels in one click</h4><p>Every cable gets a printed label that matches the list, so nothing gets plugged in wrong.</p></div>
-  </div>
-</div></section>
-
-<section class="app" id="cableruns" style="--accent:var(--cableruns);--on-accent:#2A0812"><div class="wrap">
-  <div class="app-head">
-    <img src="img/icon-cableruns.png" alt="" data-reveal>
-    <p class="eyebrow" data-reveal><b>2 · CableRuns</b> · Measure the cable <span class="badge">NEW</span></p>
-    <h2 data-reveal>Measure every cable run <em>before the truck is packed.</em></h2>
-    <p class="lede" data-reveal>Long cables run from the stage to the mixing desk at the back of the room, along walls and up to the speakers. CableRuns measures each run on the venue's floor plan, so the right lengths go on the truck and nothing comes up short on the day.</p>
-  </div>
-  <div class="feats">
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">On the plan</div><h3>Click along the path. Get the length.</h3>
-        <p>Open the venue's drawing, set the scale from anything of known length, then click along the route the cable will take. Add extra for the drop at each end.</p>
-        <ul><li>Works on any PDF floor plan, at any scale</li><li>Every run stays drawn on the plan, with its length</li></ul></div>
-      <div class="vis"><div class="shot"><img src="img/cr-plan.jpg" alt="A sample hall's audio plot with three cable runs drawn and measured, the longest 144 feet from the stage to the mixing desk" loading="lazy"></div></div>
-    </div>
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">The list</div><h3>Every run, added up.</h3>
-        <p>Each run lands in a list with its measured length and its extra, and the total cable for the whole event. One click copies it, ready to paste into a spreadsheet.</p></div>
-      <div class="vis"><div class="shot" style="--mw:380px"><img src="img/cr-runs.jpg" alt="Runs list: snake to the mixing desk 144 feet, amps to main speakers 28 feet 6, amps to subs 34 feet 6, 207 feet of cable in all" loading="lazy"></div></div>
-    </div>
-  </div>
-
-  <div class="why">
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></svg></div><h4>Measured, not guessed</h4><p>Lengths come off the venue's own drawing, to scale, with the extra for each drop counted in.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><h4>Drawings stay private</h4><p>It runs on the Mac, offline. Venue plans are never uploaded anywhere.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h4>One total for the event</h4><p>Every run and the total cable it all takes, in one list that copies into a spreadsheet.</p></div>
-  </div>
-</div></section>
-
-<section class="app" id="shopcall" style="--accent:var(--shopcall);--on-accent:#06121F"><div class="wrap">
-  <div class="app-head">
-    <img src="img/icon-shopcall.png" alt="" data-reveal>
-    <p class="eyebrow" data-reveal><b>3 · ShopCall</b> · Order the gear · computer and phone</p>
-    <h2 data-reveal>Run the shop <em>off paper.</em></h2>
-    <p class="lede" data-reveal>Everything your event uses lives on BSI's shelves until show day. ShopCall is where BSI plans it all: the gear, the crew who'll be there, the schedule and the video walls, on one page per event, with everyone looking at the same live list.</p>
-  </div>
-  <div class="feats">
-    <div class="feat has-sub">
-      <div class="txt" data-reveal><div class="k">The gig page</div><h3>Your whole event on one page.</h3>
-        <p>The gear order, the crew's call sheet, the production schedule, the patch, the LED wall and the event's files all open from one page. Anything not started yet can be started right there.</p></div>
-      <div class="vis"><div class="shot" style="--mw:520px"><img src="img/sc-gig.jpg" alt="For this gig: shop order, call sheet, production schedule, patch, LED wall, Drive folder, sub-rentals and carry-overs" loading="lazy"></div>
-        <div class="shot sub" style="--w:380px;--b:-18%;--r:-4%"><img src="img/sc-gigcrew.jpg" alt="The event's crew: who has confirmed, who can't make it, and the days each person works" loading="lazy"></div></div>
-    </div>
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">Order Builder</div><h3>Build the gear list in minutes.</h3>
-        <p>Type what you need the way you'd say it: to add six microphones, type <code>6&nbsp;sm58</code> and press Enter. Every line shows how many are actually free on your dates, counting gear still on its way back from another event, so a shortage shows up before anyone packs a truck.</p></div>
-      <div class="vis"><div class="shot" style="--mw:560px"><img src="img/sc-add.jpg" alt="The Add box: type part of a name, like 6 xlr 25" loading="lazy"></div></div>
-    </div>
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">Pull &amp; check-in</div><h3>Pull it line by line. Check it back in the same way.</h3>
-        <p>“Pulling” is taking the gear off the shelves for your event. Technicians work through the order on their phones and mark each item as it's pulled, then loaded. When it comes back, they check it in the same way and log anything damaged or missing.</p></div>
-      <div class="vis phones"><div class="shot ph"><img src="img/ph-sc-pull.jpg" alt="Pull screen on a phone: 36 of 54 items pulled" loading="lazy"></div>
-        <div class="shot panel"><img src="img/sc-intake-list.jpg" alt="Check-in list with a missing loom and a short count flagged" loading="lazy"></div></div>
-    </div>
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">Crew calls</div><h3>Call the crew. See who's confirmed.</h3>
-        <p>Each day of your event gets a call sheet: who's working, in what role, when and where, down to the meal count. Every crew member confirms from an email, and when a call changes, only the people it affects hear about it.</p></div>
-      <div class="vis"><div class="shot" style="--mw:520px"><img src="img/sc-callday.jpg" alt="Load-in day call sheet: audio, lighting, video and staging crew with their times, one open role and one person double-booked" loading="lazy"></div></div>
-    </div>
-    <div class="feat has-sub">
-      <div class="txt" data-reveal><div class="k">LED walls</div><h3>Plan the video wall down to the cable.</h3>
-        <p>Size the wall tile by tile and see its weight and power. Lay out how every data cable runs, then hand off the drawings.</p>
-        <ul><li>An elevation PDF for the venue, a content spec for your designers</li><li>A ready-to-open project for the playback computer, test patterns loaded</li></ul></div>
-      <div class="vis"><div class="shot" style="--mw:560px"><img src="img/sc-walls.jpg" alt="A 9 by 7 LED wall, its tiles numbered in the order the data cable runs, across two outputs" loading="lazy"></div>
-        <div class="shot sub" style="--w:340px;--b:-24%;--l:-10%;--r:auto"><img src="img/sc-wallfiles.jpg" alt="The wall's files: playback project, elevation PDF for the venue, content spec PDF for the client" loading="lazy"></div></div>
-    </div>
-  </div>
-
-  <div class="why">
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h4>One live list</h4><p>The desk, the office and the shop floor see the same order the moment it changes. A big screen in the shop shows every event going out and coming back.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h4>Built for phones</h4><p>It runs on any phone, with a scanner for the QR tag on every case. Each crew member gets a page of their own calls.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M16 5a3 3 0 010 6M21 20c0-2-1.5-4-4-4.6"/></svg></div><h4>Right view for each role</h4><p>Technicians, the office and the desk each open to what needs them today, and nothing they don't.</p></div>
-  </div>
-</div></section>
-
-<section class="app" id="loader" style="--accent:var(--loader);--on-accent:#1B1206"><div class="wrap">
-  <div class="app-head">
-    <img src="img/icon-loader.png" alt="" data-reveal>
-    <p class="eyebrow" data-reveal><b>4 · Loader</b> · Pack the truck</p>
-    <h2 data-reveal>Pack the truck <em>before anyone lifts a case.</em></h2>
-    <p class="lede" data-reveal>Everything for a show travels in road cases: sturdy boxes on wheels, some heavy, some fragile, some that can't be stacked. Loader plans exactly where each one goes in the truck, in 3D, before the crew starts loading.</p>
-  </div>
-  <div class="feats">
-    <div class="feat has-sub">
-      <div class="txt" data-reveal><div class="k">3D plan</div><h3>See the whole load, front to back.</h3>
-        <p>Loader knows the size, weight and rules of every case BSI owns. It blocks unsafe stacks, finds the smallest truck that fits, and builds the loading order as you go.</p>
-        <ul><li>Pack one event by hand and it learns how the crew likes to load</li><li>Suggests where the load bars and straps go</li></ul></div>
-      <div class="vis"><div class="shot"><img src="img/ld-truck.jpg" alt="A 48-foot trailer packed with 39 numbered cases in 3D" loading="lazy"></div>
-        <div class="shot sub" style="--w:300px;--b:-16%;--r:-6%"><img src="img/ld-insp.jpg" alt="This load: 26 percent of the space filled" loading="lazy"></div></div>
-    </div>
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">What's inside</div><h3>Spot the speakers from across the room.</h3>
-        <p>Every case knows what's packed in it. Color the truck by contents and each group stands out: speakers, amplifiers, mixing consoles, cable.</p></div>
-      <div class="vis"><div class="shot"><img src="img/ld-colour.jpg" alt="The truck colored by what's inside each case" loading="lazy"></div></div>
-    </div>
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">Load-out</div><h3>Hand the crew a checklist, not a guess.</h3>
-        <p>Every case in loading order, with a box to tick going in and coming out. The same plan shows up on the crew's phones, so unloading at the venue goes in the right order too.</p></div>
-      <div class="vis"><div class="shot"><img src="img/ld-checklist.jpg" alt="Loadout checklist for the 48-foot trailer, 3 of 39 cases loaded" loading="lazy"></div></div>
-    </div>
-  </div>
-
-  <div class="why">
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h4>Smallest truck that fits</h4><p>It tries every truck and picks the smallest one that holds the whole event.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v4M12 17h.01"/></svg></div><h4>Safe stacks only</h4><p>Heavy on light, fragile under weight, cases that must stay upright: all blocked.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></svg></div><h4>Labels and checklist</h4><p>Every case gets a color-coded label for your event, plus a checklist for the crew.</p></div>
-  </div>
-</div></section>
-
-<section class="app" id="trusstape" style="--accent:var(--trusstape);--on-accent:#2A0A2E"><div class="wrap">
-  <div class="app-head">
-    <img src="img/icon-trusstape.png" alt="" data-reveal>
-    <p class="eyebrow" data-reveal><b>5 · TrussTape</b> · Hang the lights</p>
-    <h2 data-reveal>Stick the lighting plan <em>on the truss.</em></h2>
-    <p class="lede" data-reveal>Stage lights hang from truss, the metal beams above a stage. TrussTape turns the lighting designer's plan into a full-size paper tape. Stick it on the truss, and every light's label sits exactly where that light hangs.</p>
-  </div>
-  <div class="feats">
-    <div class="feat has-sub">
-      <div class="txt" data-reveal><div class="k">The tape</div><h3>Hang every light in the right spot, first time.</h3>
-        <p>Each label says which light goes there and what it's for, printed along a ruler so the crew can measure as they go. It prints on an ordinary receipt printer.</p></div>
-      <div class="vis"><div class="shot" style="--mw:520px"><img src="img/tt-tape-close.jpg" alt="Printed tape label: unit 1, channel 101, Chauvet Rogue R2X Spot, key light, 18 feet stage right" loading="lazy"></div>
-        <div class="shot sub" style="--w:260px;--l:-6%;--r:auto;--b:-22%"><img src="img/tt-tape-head.jpg" alt="Tape header: Truss 1, page 1 of 13, Concert @ TAGS Summer Stage" loading="lazy"></div></div>
-    </div>
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">From the plan</div><h3>Straight from the designer's drawing.</h3>
-        <p>Lighting plans are drawn in Vectorworks, a design program for stage and venue plans. One click exports the plan to TrussTape, which lists every truss and lets you choose what each label shows.</p></div>
-      <div class="vis"><div class="shot" style="--mw:440px"><img src="img/tt-fields.jpg" alt="Label options: unit, channel, fixture type, address, color, purpose" loading="lazy"></div></div>
-    </div>
-  </div>
-
-  <div class="why">
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></svg></div><h4>Measured to the inch</h4><p>Labels land exactly where each light hangs, on a ruler the crew can read.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></svg></div><h4>Any receipt printer</h4><p>No special hardware. Print a whole truss in a few minutes.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><h4>Straight from the plan</h4><p>Nothing is retyped, so what's on the tape matches the designer's drawing.</p></div>
-  </div>
-</div></section>
-
-<section class="app" id="standby" style="--accent:var(--standby);--on-accent:#1D1A17"><div class="wrap">
-  <div class="app-head">
-    <img src="img/icon-standby.png" alt="" data-reveal>
-    <p class="eyebrow" data-reveal><b>6 · StandBy</b> · Call the show</p>
-    <h2 data-reveal>Call the show. <em>Every GO on the Space bar.</em></h2>
-    <p class="lede" data-reveal>A live show runs on cues: the moment the lights change, a video rolls, a speaker walks on. One person, the show caller, says GO for each one. In StandBy the caller presses the Space bar for every GO, and everyone backstage sees where the show is, what's next and whether it's on time.</p>
-  </div>
-  <div class="feats">
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">Run of show</div><h3>Build the running order in StandBy.</h3>
-        <p>Every cue, how long it runs and when it starts, in one grid grouped into sections. Times add up as you type, and a cue that can't make its set time gets flagged long before the show.</p></div>
-      <div class="vis"><div class="shot"><img src="img/sb-builder.jpg" alt="The running order for Concert @ TAGS Summer Stage: pre-show calls, doors and the show, each cue with its length, start, end and departments" loading="lazy"></div></div>
-    </div>
-    <div class="feat has-sub">
-      <div class="txt" data-reveal><div class="k">The caller</div><h3>StandBy, GO.</h3>
-        <p>The next cue waits in amber, on “standby”, naming each department it needs. Press Space and it goes live in green, with its clock running and the next cue lined up behind it. You always know if the show is running early or late.</p></div>
-      <div class="vis"><div class="shot" style="--mw:520px"><img src="img/sb-standby.jpg" alt="Standby card: cue 7, blackout and headliner intro video" loading="lazy"></div>
-        <div class="shot sub" style="--w:360px;--b:-20%;--r:-4%"><img src="img/sb-live.jpg" alt="Live card: cue 6, Guest 2 and Guest 3 set" loading="lazy"></div></div>
-    </div>
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">Every screen</div><h3>Change it once. Every screen updates.</h3>
-        <p>Speakers run long. Doors open late. Change a cue and every crew member's phone, every backstage screen and the speaker's countdown update instantly. Crew just scan a QR code, nothing to install.</p></div>
-      <div class="vis"><div class="shot"><img src="img/sb-display.jpg" alt="Backstage display: Show on time, the live cue and its clock" loading="lazy"></div></div>
-    </div>
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">Teleprompter</div><h3>The speaker's script and the cues, in step.</h3>
-        <p>The script scrolls on a teleprompter in front of the speaker. The caller sees exactly how many lines are left before the next cue, so the lights change on the right word, and anyone on the network can watch the speaker's screen from a phone.</p></div>
-      <div class="vis"><div class="shot"><img src="img/sb-preview.jpg" alt="Teleprompter: Good evening, Summer Stage" loading="lazy"></div></div>
-    </div>
-  </div>
-
-  <div class="why">
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h4>Every screen in sync</h4><p>One computer runs the show. Everyone else just opens a link on the same Wi-Fi.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h4>Always on time</h4><p>Every cue has a clock, so you know if the show is early or late before anyone asks.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></div><h4>Safe on show day</h4><p>Crew can follow and edit, but only the caller can move the show forward.</p></div>
-  </div>
-</div></section>
-
-<section class="app" id="readback" style="--accent:var(--readback);--on-accent:#2A0C08"><div class="wrap">
-  <div class="app-head">
-    <img src="img/icon-readback.png" alt="" data-reveal>
-    <p class="eyebrow" data-reveal><b>7 · ReadBack</b> · Read the comms <span class="badge">NEW</span></p>
-    <h2 data-reveal>Every word on comms, <em>written out live.</em></h2>
-    <p class="lede" data-reveal>Comms is the headset intercom the crew talks on during a show: the caller on one channel, lighting, audio and video on theirs. ReadBack listens to every channel on a Mac at the venue and turns it into live text as it's said, with no internet needed.</p>
-  </div>
-  <div class="feats">
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">Every channel</div><h3>See the calls, not just hear them.</h3>
-        <p>One column per channel, or one feed of everything in order. “Standby” and “GO” light up, so a call that was missed in the noise stands out.</p>
-        <ul><li>Linked to StandBy, it ticks off each department as they stand by</li><li>The whole night is kept as a transcript for the show report</li></ul></div>
-      <div class="vis"><div class="shot" style="--mw:600px"><img src="img/rb-feed.jpg" alt="The comms written out live, one feed: stage manager, lighting, audio and video calling the headliner intro, cue 7 GO and 7.5 GO" loading="lazy"></div></div>
-    </div>
-    <div class="feat">
-      <div class="txt" data-reveal><div class="k">On any phone</div><h3>Follow the comms without a headset.</h3>
-        <p>Anyone on the venue's Wi-Fi can open the text on a phone: a producer, the client, a crew member who stepped off headset. Swipe between channels. Nothing to install.</p></div>
-      <div class="vis phones"><div class="shot ph"><img src="img/rb-phone.jpg" alt="The stage manager's channel on a phone: standby lights cue 7, cue 7 GO, standby 7.5, 7.5 GO" loading="lazy"></div></div>
-    </div>
-  </div>
-
-  <div class="why">
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><h4>Stays in the building</h4><p>The speech is turned into text on the Mac itself. Nothing said on comms is sent anywhere.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></div><h4>Never presses GO</h4><p>It marks and writes things down for the caller. Only a person moves the show forward.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h4>A record of the night</h4><p>Every line, with the time and the cue that was live, goes into the show report.</p></div>
-  </div>
-</div></section>
-
-<section class="kit" id="trust"><div class="wrap">
-  <p class="eyebrow" data-reveal>Under all seven</p>
-  <h2 data-reveal>Built to be trusted on show day.</h2>
-  <div class="why">
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><h4>Never changes mid-show</h4><p>The show-day apps never update during a show, and every update to every app can be rolled back.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h4>Works on what you're holding</h4><p>Laptops, tablets and phones all see the same plan. Most people just open a link.</p></div>
-    <div data-reveal><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M16 5a3 3 0 010 6M21 20c0-2-1.5-4-4-4.6"/></svg></div><h4>Built by the crew who use it</h4><p>BSI's own technicians design and test these on real events, and they change as the work does.</p></div>
+<section class="trust"><div class="wrap">
+  <p class="k" data-reveal style="--accent:var(--muted)">Under all of them</p>
+  <h2 data-reveal style="margin-top:14px">Built to be trusted on show day.</h2>
+  <div class="pts">
+    <div data-reveal><h3>Never changes mid-show</h3><p>The show-day apps never ask to update during a show, and every update to every app can be rolled back.</p></div>
+    <div data-reveal><h3>Works on what you're holding</h3><p>Laptops, tablets and phones all see the same plan. Most people just open a link.</p></div>
+    <div data-reveal><h3>Built by the crew who use it</h3><p>BSI's own technicians design and test these on real events, and they change as the work does.</p></div>
   </div>
 </div></section>
 
@@ -318,7 +365,7 @@
     <details><summary>Can I use these apps for my event?</summary><p>Yes, by having BSI Production run it. The apps come with BSI's crew and aren't sold or licensed separately.</p></details>
     <details><summary>What kinds of events are they built for?</summary><p>Corporate events, galas, conferences, campus events, concerts and installs. Anything with sound, lighting, video and a running order.</p></details>
     <details><summary>Does my team need to install anything?</summary><p>No. Your team can follow the show from any phone or laptop by scanning a QR code or opening a link.</p></details>
-    <details><summary>What happens when the plan changes at the last minute?</summary><p>Change it once. Every phone and screen looking at that plan updates instantly, from the shop to backstage.</p></details>
+    <details><summary>What happens when the plan changes at the last minute?</summary><p>Change it once. Every phone and screen looking at that plan updates, from the shop to backstage.</p></details>
     <details><summary>Does the show depend on the internet?</summary><p>No. StandBy and ReadBack run the show over the venue's local network. The shop tools use the internet, but they're done before doors open.</p></details>
     <details><summary>Who built them?</summary><p>BSI Production's own crew, for the way BSI actually works. They replace spreadsheets, printouts and a lot of phone calls.</p></details>
   </div>
@@ -326,14 +373,14 @@
 
 <section class="cta"><div class="wrap">
   <h2 data-reveal>One plan, from the shop to the last cue.</h2>
-  <p class="lede" data-reveal>Want to see how BSI would run your event? We'll walk you through it.</p>
-  <div class="btns" data-reveal><a class="btn pri" href="mailto:info@bsiproduction.com">info@bsiproduction.com</a></div>
+  <p data-reveal>Want to see how BSI would run your event? We'll walk you through it.</p>
+  <a class="mail" data-reveal href="mailto:info@bsiproduction.com">info@bsiproduction.com</a>
 </div></section>
 
 <footer class="foot"><div class="wrap">
-  <img src="img/bsi-mark-white.png" alt="BSI">
+  <img src="img/bsi-mark-white.png" alt="BSI" width="300" height="204" loading="lazy" decoding="async">
   <span>BSI Production · Built in-house · 2026</span>
 </div></footer>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=11"></script>
 </body>
 </html>
